@@ -9,7 +9,7 @@ alwaysApply: true
 
 ## 一、目录与代码归属
 
-所有路径均相对 Unity 项目根目录，不写死开发机绝对路径。
+仓库根目录统一维护 `AGENTS.md`、`.cursor/rules/` 和 `.agents/skills/`；Unity 工程位于仓库下的 `gameDemo/`。下表中的 `Assets/`、`Packages/`、`ProjectSettings/` 和工程报告 `Docs/` 路径相对 Unity 工程根目录，其余规范与 Skill 路径相对仓库根目录，不写死开发机绝对路径。
 
 | 内容 | 放置位置 |
 | --- | --- |
@@ -110,6 +110,8 @@ XxxView
 - 模拟模式成功不等于 Android 资源构建成功，导出 Gradle 工程不等于 APK/真机验证成功；结论必须匹配实际证据。
 
 ## 七、维护边界
+
+- 所有层级的 `Docs/` 目录仅在本地保存，不纳入 Git，也不上传。新增报告和截图沿用本地 Docs 路径，不使用强制添加绕过忽略规则。
 
 - 不因新增通用功能重新引入已移除的俄罗斯方块专用菜单、Assets/Tests 目录及依赖其测试组件的菜单脚本；用户明确要求恢复时再处理。
 - 保留通用的新建 UI、节点绑定、PlayerPrefs、包配置检查、资源构建前检查和安卓导出工具。

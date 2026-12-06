@@ -56,5 +56,8 @@ Thumbs.db
 Desktop.ini
 ~$*
 
+# 文档、检查报告和截图只在本地保留，所有层级均不上传。
+[Dd]ocs/
+
 # 保留源文件、源资源及其 .meta、Packages、ProjectSettings、
-# AGENTS.md、.cursor/rules、.agents/skills 和 Docs。
+# AGENTS.md、.cursor/rules 和 .agents/skills。
