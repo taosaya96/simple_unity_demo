@@ -2,7 +2,7 @@
 
 - 所有层级的 Docs 目录仅在本地保存文档、报告和截图，不纳入 Git，也不上传；已有跟踪应取消，保留本地文件。
 
-目录、文件命名、代码归属、UI 制作和构建的详细项目规则见 `.cursor/rules/project-conventions.mdc`；修改约定时与本文件及相关 Skill 保持一致。
+目录、文件命名、代码归属、UI 制作和构建前，读取 `.agents/rules/project-conventions.mdc` 中的详细项目规则；修改约定时与本文件及相关 Skill 保持一致。
 
 - 项目公共代码统一放在 Core，使用默认 Assembly-CSharp；不要为了 JSON、存档或数据模型另建独立 asmdef。第三方插件保留原有程序集结构。
 - JSON 序列化、解析统一使用 GameDemo.JsonCore，业务层不直接调用 JsonConvert/JsonUtility。

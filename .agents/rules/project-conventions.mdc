@@ -9,7 +9,7 @@ alwaysApply: true
 
 ## 一、目录与代码归属
 
-仓库根目录统一维护 `AGENTS.md`、`.cursor/rules/` 和 `.agents/skills/`；Unity 工程位于仓库下的 `gameDemo/`。下表中的 `Assets/`、`Packages/`、`ProjectSettings/` 和工程报告 `Docs/` 路径相对 Unity 工程根目录，其余规范与 Skill 路径相对仓库根目录，不写死开发机绝对路径。
+仓库根目录统一维护 `AGENTS.md`、`.agents/rules/` 和 `.agents/skills/`；Unity 工程位于仓库下的 `gameDemo/`。下表中的 `Assets/`、`Packages/`、`ProjectSettings/` 和工程报告 `Docs/` 路径相对 Unity 工程根目录，其余规范与 Skill 路径相对仓库根目录，不写死开发机绝对路径。
 
 | 内容 | 放置位置 |
 | --- | --- |
@@ -26,7 +26,7 @@ alwaysApply: true
 | 其他资源 | 按类型归入 `Res` 下的相应目录，如 `Sprites`、`Textures`、`Materials`；有实际需要才建目录 |
 | 使用文档、用户要求保存的检查报告 | `Docs/`，按主题分类 |
 | 项目 Skill | `.agents/skills/<skill-name>/SKILL.md` |
-| 项目规则 | `.cursor/rules/*.mdc` |
+| 项目规则 | `.agents/rules/*.mdc` |
 
 - `Core` 只放可复用的框架能力。游戏规则、业务状态、业务数据模型不放进 Core。
 - `Res` 的一级目录按资源类型分类，不能建立 `Res/Tetris` 这样的玩法总目录。业务代码可以按玩法分模块，资源不照搬代码的模块结构。
