@@ -1,0 +1,124 @@
+PASS 七袋随机首袋包含全部七种方块
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 四次旋转恢复原形
+PASS 边界碰撞阻止越界
+PASS 软降得分
+PASS 硬降落点、锁定和计分一致
+PASS 四行消除与等级倍率
+PASS 持续消行不会触发胜利或结束
+PASS 四行消除与等级倍率
+PASS 持续消行不会触发胜利或结束
+PASS 四行消除与等级倍率
+PASS 持续消行不会触发胜利或结束
+PASS 四行消除与等级倍率
+PASS 持续消行不会触发胜利或结束
+PASS 四行消除与等级倍率
+PASS 持续消行不会触发胜利或结束
+PASS 四行消除与等级倍率
+PASS 持续消行不会触发胜利或结束
+PASS 四行消除与等级倍率
+PASS 持续消行不会触发胜利或结束
+PASS 四行消除与等级倍率
+PASS 持续消行不会触发胜利或结束
+PASS 四行消除与等级倍率
+PASS 持续消行不会触发胜利或结束
+PASS 四行消除与等级倍率
+PASS 持续消行不会触发胜利或结束
+PASS 无限等级循环与加速
+PASS 堆顶进入失败状态
+PASS 重开清空整局状态
+PASS 窗口预制体存在：TetrisMenuView
+PASS 窗口不含旧版 Text：TetrisMenuView
+PASS TMP 字体、材质已绑定：TetrisMenuView
+PASS 窗口预制体存在：TetrisHUDView
+PASS 窗口不含旧版 Text：TetrisHUDView
+PASS TMP 字体、材质已绑定：TetrisHUDView
+PASS 窗口预制体存在：TetrisSettingsView
+PASS 窗口不含旧版 Text：TetrisSettingsView
+PASS TMP 字体、材质已绑定：TetrisSettingsView
+PASS 窗口预制体存在：TetrisPauseView
+PASS 窗口不含旧版 Text：TetrisPauseView
+PASS TMP 字体、材质已绑定：TetrisPauseView
+PASS 窗口预制体存在：TetrisGameOverView
+PASS 窗口不含旧版 Text：TetrisGameOverView
+PASS TMP 字体、材质已绑定：TetrisGameOverView
+PASS 完整游戏入口为 TetrisGame 预制体
+PASS 画布与输入系统都在游戏预制体内
+PASS 构建入口只有 Main 场景
+PASS 不再保留独立 Tetris 场景
+PASS Main 场景未预放游戏实例
+PASS Main 通过资源系统实例化游戏预制体
+PASS 游戏预制体经过 YooAsset 加载并缓存
+PASS 主菜单启动
+PASS 竖屏布局完整位于屏幕内：01-menu
+PASS 游戏预制体包含可调方向光与 UI 光照桥接
+PASS 方块受光 Shader 编译与绑定成功
+PASS 真实法线贴图按 Normal Map 导入
+PASS 竖屏布局完整位于屏幕内：09-light-left
+PASS 竖屏布局完整位于屏幕内：10-light-right
+PASS 旋转实际方向光改变方块明暗与高光，像素差=0.0227
+PASS 竖屏布局完整位于屏幕内：11-normal-flat
+PASS 同一光照下关闭法线改变晶面渲染，像素差=0.0112
+PASS 竖屏布局完整位于屏幕内：12-light-off
+PASS 光强归零时方块只保留环境光
+PASS 方块光照不影响标题等普通 UI
+PASS 主菜单打开设置
+PASS 落点开关保存
+PASS 音量设置连接音效系统
+PASS 竖屏布局完整位于屏幕内：02-settings
+PASS 竖屏布局完整位于屏幕内：02-settings
+PASS 开始新游戏
+PASS 触屏长按连续移动，松开停止
+PASS 移动、旋转和落块已连接
+PASS 竖屏布局完整位于屏幕内：03-game
+PASS 棋盘与预览实际生成可见网格
+PASS 棋盘与预览实际生成可见网格
+PASS 棋盘与预览实际生成可见网格
+PASS 棋盘与预览实际生成可见网格
+PASS 暂停同时阻止计时与全部玩法输入
+PASS 竖屏布局完整位于屏幕内：04-pause
+PASS 竖屏布局完整位于屏幕内：04-pause
+PASS 从暂停设置返回仍保持暂停
+PASS 继续游戏
+PASS 暂停重开
+PASS 特效已绑定星芒贴图且不拦截点击
+PASS 消行特效使用压缩前的原始行坐标
+PASS 硬降和四行消除实际发射特效
+PASS 竖屏布局完整位于屏幕内：08-clear-effects
+PASS 暂停时特效时钟停止
+PASS 重开清理旧粒子
+PASS 堆顶显示失败窗口
+PASS 竖屏布局完整位于屏幕内：05-gameover
+PASS 竖屏布局完整位于屏幕内：05-gameover
+PASS 失败后再来一局
+PASS 返回主菜单与最高分保存
+PASS 竖屏布局完整位于屏幕内：06-menu-tall
+PASS 竖屏布局完整位于屏幕内：07-game-tall
+PASS 弹窗预制体遮罩拦截背景按钮
+PASS 重新加载场景清理旧窗口并回到主菜单

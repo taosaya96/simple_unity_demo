@@ -1,0 +1,118 @@
+---
+description: GameDemo 项目规范：目录和文件命名、代码归属、UI 制作与绑定、资源加载、JSON 存档及构建工具。
+alwaysApply: true
+---
+
+# GameDemo 项目约定
+
+适用于本 Unity 项目的自有代码、资源与编辑器工具。先读项目根目录 [AGENTS.md](../../AGENTS.md)，按当前源码执行；用户新指令优先。第三方代码保留原有目录、命名空间和程序集，不为了统一格式批量改写。
+
+## 一、目录与代码归属
+
+所有路径均相对 Unity 项目根目录，不写死开发机绝对路径。
+
+| 内容 | 放置位置 |
+| --- | --- |
+| 场景与启动入口 | `Assets/Scenes/Main.unity`、`Assets/Game/Scripts/Main.cs` |
+| 通用框架 | `Assets/Game/Scripts/Core/<功能>/` |
+| 游戏业务 | `Assets/Game/Scripts/Game/<模块>/` |
+| 业务 UI 脚本 | `Assets/Game/Scripts/Game/UI/` 或 `Assets/Game/Scripts/Game/<模块>/UI/` |
+| UI 框架 | `Assets/Game/Scripts/Core/UI/` |
+| Unity 编辑器窗口、生成器、构建工具 | `Assets/Editor/`，较大功能可在其下分目录 |
+| UI 预制体 | `Assets/Game/Res/UI/` |
+| 游戏/通用物体预制体 | `Assets/Game/Res/Prefabs/` |
+| 字体、TMP 字体资产及关联许可证 | `Assets/Game/Res/Fonts/` |
+| 音效和音乐 | `Assets/Game/Res/Audio/` |
+| 其他资源 | 按类型归入 `Res` 下的相应目录，如 `Sprites`、`Textures`、`Materials`；有实际需要才建目录 |
+| 使用文档、用户要求保存的检查报告 | `Docs/`，按主题分类 |
+| 项目 Skill | `.agents/skills/<skill-name>/SKILL.md` |
+| 项目规则 | `.cursor/rules/*.mdc` |
+
+- `Core` 只放可复用的框架能力。游戏规则、业务状态、业务数据模型不放进 Core。
+- `Res` 的一级目录按资源类型分类，不能建立 `Res/Tetris` 这样的玩法总目录。业务代码可以按玩法分模块，资源不照搬代码的模块结构。
+- JSON 模型可放所属业务模块的 `Data` 子目录，不要求统一塞进独立 Data 程序集，也不要求继承公共模型基类。
+- 自有代码使用默认公共程序集，不为 JSON、存档、数据模型等功能另建 asmdef。第三方原有 asmdef 保留。
+- Editor API 只出现在 Editor 目录或明确的 `UNITY_EDITOR` 条件分支，不让运行时代码依赖 UnityEditor。
+- 已有历史路径不因写新功能顺手批量迁移。新增业务 UI 应遵循上表；新建 UI 工具若仍显示旧默认 `Scripts/UI`，先在窗口里选择业务目录再生成。
+
+## 二、文件与代码命名
+
+- 自有运行时和 Editor 代码统一使用 `namespace GameDemo`，不新建其他业务命名空间。
+- C# 文件和主要类型同名，使用 PascalCase，例如 `SettingsView.cs` 对应 `SettingsView`。新名称应表达职责，避免 `Test`、`NewScript` 等临时名称进入正式功能。
+- 类型、方法和公开属性用 PascalCase；新私有字段、参数、局部变量用 camelCase。维护现有文件时保持局部风格，不批量重命名迁入的框架/第三方代码。
+- 界面类型使用清楚的 `XxxView` 名称，UI 脚本、根组件和预制体同名。生成前检查同名类和资产，不能覆盖其他界面。
+- 资源地址当前按文件名生成；跨类型目录也要检查主资源重名，不能只凭路径不同就认为地址不会冲突。
+- 移动/重命名 Unity 资产通过 AssetDatabase，保留 `.meta` 和 GUID；同步代码路径、生成器、采集设置及相关文档。不能删除重建资产来完成迁移。
+- 重命名 C# 字段时保留已发布的 JSON 字段名；Unity 序列化字段重命名时考虑保留原有预制体/场景数据。
+
+## 三、场景与游戏入口
+
+- 游戏构建场景只保留 Main。不要为某个玩法新建独立游戏场景。
+- Main 等待 `AssetManager.Init()` 完成，配置公共音频加载器，再通过资源地址加载并实例化游戏预制体。
+- 游戏控制器、画布、输入系统及窗口引用封装在游戏预制体中；Main 场景不预放完整游戏实例。
+- 游戏预制体放 `Res/Prefabs`。当前示例地址为 `TetrisGame`，具体使用 Main 配置，不硬编码另一套场景入口。
+- 退出或重新加载时处理异步取消、实例和 UI 缓存，避免晚到结果、重复 EventSystem 与残留窗口。
+
+## 四、UI 的标准做法
+
+### 生成与结构
+
+- 优先使用 `工具/新建 UI`，填写有效类名，选择上述业务代码目录和 `Assets/Game/Res/UI`，选择层级及 Content 窗口动画。
+- 每个界面继承 `UIView`，通过现有 `UIManager` 打开、关闭和缓存，不自行建立并行的窗口管理系统。
+- 根节点挂界面脚本和 `PrefabBinder`；动画组件可选。默认结构：
+
+```text
+XxxView
+├── MASK       Image + UIInputBlocker
+└── Content    界面视觉内容
+```
+
+- `MASK` 在 `Content` 前，是它的兄弟节点。遮罩颜色、透明度和点击阻挡由预制体自己配置；UIManager 不创建运行时遮罩。
+- 按当前竖屏 CanvasScaler 和安全区域方案布局，检查普通竖屏、全面屏和刘海安全区域；不要给每个窗口额外创建 Canvas/EventSystem。
+
+### 文本与节点绑定
+
+- 游戏文字使用 `TextMeshProUGUI` / `TMP_Text`，不新增 `UnityEngine.UI.Text`。中文 TMP 字体资产随项目提供，放 `Res/Fonts`。
+- 节点绑定使用现有 PrefabBinder 工具，不复制 Arrow 项目的业务基类或另写一套绑定器。
+- 用 `binder.GetObj<T>(绑定名)` 获取对应组件，绑定名与预制体条目一致。TMP 文本用 `binder.GetObj<TMP_Text>(绑定名).text` 更新；旧 `SetText` 返回的是 uGUI Text，不用于新的 TMP 界面。
+- 按钮使用 `binder.SetButton(绑定名, 回调)`；该公共方法会播放 `click` 音效并添加监听，不要再额外播放一次点击音效。
+- `SetButton`、`SetToggle`、`SetSlider` 是追加监听。固定事件在 `OnCreate` 中绑定一次，不在每次 `OnOpen` 中重复添加。
+- Toggle/Slider 回显优先使用 `SetIsOnWithoutNotify` / `SetValueWithoutNotify`，避免打开设置窗口就触发保存或业务回调。
+
+### 生命周期与动画
+
+- `OnCreate`：节点初始化与一次性事件绑定。
+- `OnOpen` / `OnRefresh`：接收数据并刷新显示；需要的运行期订阅与对应的退订成对处理。
+- `OnClose`：解除界面打开期间的订阅、停止该界面的工作，避免关闭后继续更新。
+- 子类覆盖 `OnDestroy` 时调用 `base.OnDestroy()`，保留 UIManager 的销毁通知。
+- 通过 UIView/窗口动画组件选择预置。窗口动画只修改 `UIView.Content`，不能缩放、移动或淡出根节点和 MASK；缺少 Content 时跳过，不回退根节点。
+- 开关窗过程沿用现有取消与失效处理；暂停、设置、失败弹窗都要验证底层按钮不能穿透。原始 Input/Physics 输入还需按游戏状态单独阻断。
+- 属性汉化只针对 UIFX。不要汉化或替换原生 uGUI 组件、按钮创建菜单和布局菜单的名称。
+
+## 五、资源、对象池、音频与存档
+
+- 资源统一经过现有 YooAsset/AssetManager 链路。业务不使用 Resources.Load 或场景硬引用绕过缺包和错误地址。
+- `AssetManager.LoadAsset<T>` 只查缓存；需要加载时使用 `LoadAssetAsync<T>`，等待初始化并处理失败、取消和对象销毁。
+- 需要复用的物体优先使用现有 PoolManager；明确回收与源资源句柄的生命周期，消费者还在使用时不能 ReleaseAll。
+- 音频使用 AudioKit 和公共 YooAssetLoaderPool；游戏业务不替换成独立加载器掩盖初始化问题。
+- 存档沿用 ArchiveManager、PlayerPrefsUtility 及现有绑定属性，JSON 统一走 `GameDemo.JsonCore`，业务不直接调用 JsonConvert/JsonUtility。
+- 自有 JSON 数据模型使用 `[JsonObject(MemberSerialization.OptIn)]`；持久化成员显式指定 `[JsonProperty("固定字段名")]`，不保存的成员用 JsonIgnore。
+- JSON/模型变更后用现有 JSON 检查与自检工具，按类型维护 link.xml。link.xml 只防裁剪，不等于混淆字段安全；不整体排除或保留 Assembly-CSharp 来回避问题。
+
+## 六、包配置与构建
+
+- YooAsset 相关工作先读项目 [gamedemo-yooasset Skill](../../.agents/skills/gamedemo-yooasset/SKILL.md)，按实际源码与包版本执行。
+- 包配置检查工具的自动补齐白名单只有：`com.besty.unity-skills`、`com.coffee.ui-particle`、`com.cysharp.unitask`、`com.tuyoogame.yooasset`。基准来源以 `CorePackageChecker.Requirements` 为准。
+- 只补缺失项，保留已有版本、Git 来源、其他包和未知字段。YooAsset 使用版本号来源时检查 scopedRegistries，必要时合并 OpenUPM URL 与 scope，不覆盖其他注册表。
+- UniTask 若已内嵌在 Assets/Plugins，不能自动再添加 UPM 副本；两份同时存在时提示重复，不擅自删除。
+- `工具/构建工程`：填写包名、App 名、独立空导出目录；Icon 可选，留空使用 Unity 默认图标。
+- 构建前检查 Android 资源报告、内置版本、加密方式和文件；导出流程先构建并内置 YooAsset 资源，再复查并仅用 Main 导出 Gradle 工程。
+- 模拟模式成功不等于 Android 资源构建成功，导出 Gradle 工程不等于 APK/真机验证成功；结论必须匹配实际证据。
+
+## 七、维护边界
+
+- 不因新增通用功能重新引入已移除的俄罗斯方块专用菜单、Assets/Tests 目录及依赖其测试组件的菜单脚本；用户明确要求恢复时再处理。
+- 保留通用的新建 UI、节点绑定、PlayerPrefs、包配置检查、资源构建前检查和安卓导出工具。
+- 修改代码后等待 Unity 编译结果；按影响范围验证，不把旧报告或菜单 executed 回执当作本次功能通过。
+- 用户只要求检查时默认只读；不顺手构建、切换平台、安装包或覆盖预制体。用户要求执行这些工作时按已有授权完成，不额外制造重复确认。
+- 新增或调整已确认的项目约定时，同步本文件、AGENTS.md 及相关 Skill/生成工具，避免后续工具生成到旧目录或文档指向已删除入口。

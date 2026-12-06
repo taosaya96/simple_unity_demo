@@ -1,0 +1,14 @@
+PASS 缺少指定包时补齐四包和 YooAsset 注册表
+PASS 补齐白名单包含 UnitySkills、UIParticle、UniTask、YooAsset，不添加其他包
+PASS 重复补齐不改写清单、不重复添加注册表
+PASS 保留已有指定包版本
+PASS 保留白名单外的包和未知顶层字段
+PASS 保留其他注册表配置
+PASS UniTask 已内嵌时不追加 UPM 副本
+PASS 同时存在 UPM 与内嵌 UniTask 时提示重复安装
+PASS 复用现有 OpenUPM 注册表并保留原 scopes
+PASS 已补充的 scope 不会重复追加
+PASS YooAsset 使用 Git 来源时不强加注册表
+PASS 无效 manifest 结构拒绝自动覆盖
+PASS 自检未修改真实 manifest.json，未请求 UPM 解析
+CURRENT 缺失指定包：0；重复安装：1；缺少 YooAsset 注册表：False

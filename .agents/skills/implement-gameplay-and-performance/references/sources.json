@@ -1,0 +1,295 @@
+[
+    {
+        "id":  "raycasting",
+        "url":  "https://gamedev-cheatsheet.com/concepts/raycasting/",
+        "local":  "references/raycasting.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "442CF31F86CEB7A6F1D2669A9D1D62225B65C682DAEE22B2780E28371DF50F24"
+    },
+    {
+        "id":  "normals",
+        "url":  "https://gamedev-cheatsheet.com/concepts/normals/",
+        "local":  "references/normals.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "36F10A358CAA2B8AB8E41679CAEC671FE6F31C8B1F76DBC2E14CA7A5C27C218E"
+    },
+    {
+        "id":  "level-of-detail",
+        "url":  "https://gamedev-cheatsheet.com/concepts/level-of-detail/",
+        "local":  "references/level-of-detail.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "CE821680550C0D7D804EA78687243086CFD0B55A177E6B24D54C789D9131BD41"
+    },
+    {
+        "id":  "frustum-culling",
+        "url":  "https://gamedev-cheatsheet.com/concepts/frustum-culling/",
+        "local":  "references/frustum-culling.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "ECBE66E781035399602C88387534C28553928C9CCD40F403D38D640BB6B32DAD"
+    },
+    {
+        "id":  "fragment-shader",
+        "url":  "https://gamedev-cheatsheet.com/concepts/fragment-shader/",
+        "local":  "references/fragment-shader.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "FEF64F373E2576E80C821D46F6205FEEA7876F78AC9CFF57C1F7A82A055FD7A3"
+    },
+    {
+        "id":  "billboarding",
+        "url":  "https://gamedev-cheatsheet.com/concepts/billboarding/",
+        "local":  "references/billboarding.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "5C1633CC2AA6AC266928A13F16B04C3883B352951125B844A6FCDEA52B7DFF9E"
+    },
+    {
+        "id":  "quaternions",
+        "url":  "https://gamedev-cheatsheet.com/concepts/quaternions/",
+        "local":  "references/quaternions.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "A759891930EDDDDE5F68BD888CE2BE98A6BD3C0B8D4706CB714FF02C3A124C50"
+    },
+    {
+        "id":  "z-fighting",
+        "url":  "https://gamedev-cheatsheet.com/concepts/z-fighting/",
+        "local":  "references/z-fighting.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "08755429185A4933E42DE0994EC50F6EBC2AE27F91D6759286D556EA33A067CD"
+    },
+    {
+        "id":  "delta-time",
+        "url":  "https://gamedev-cheatsheet.com/concepts/delta-time/",
+        "local":  "references/delta-time.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "269DBB7EE4F3444EB9AA661DF373203A552EF1FAEF0F3E60236B8FF15A9FED65"
+    },
+    {
+        "id":  "coyote-time",
+        "url":  "https://gamedev-cheatsheet.com/concepts/coyote-time/",
+        "local":  "references/coyote-time.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "9833B3DC37218D0B553BC327A74979C39F313509FF2A1C124D95439A4B501C25"
+    },
+    {
+        "id":  "easing",
+        "url":  "https://gamedev-cheatsheet.com/concepts/easing/",
+        "local":  "references/easing.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "3C0AD81ED3C73C4DECB62D45910B6F14DF265B7AEB7430F10A93363F668B8248"
+    },
+    {
+        "id":  "screen-shake",
+        "url":  "https://gamedev-cheatsheet.com/concepts/screen-shake/",
+        "local":  "references/screen-shake.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "DF71FB5EA5982FE0424C8137AFBCE58B700470DD9632ED2F8F636E3801ED03BD"
+    },
+    {
+        "id":  "squash-and-stretch",
+        "url":  "https://gamedev-cheatsheet.com/concepts/squash-and-stretch/",
+        "local":  "references/squash-and-stretch.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "5B25610F63F9C83CD0991C29A735E81B2FCA1D2FC76B9D5E3C1AC0C25FA1A35C"
+    },
+    {
+        "id":  "camera-deadzone",
+        "url":  "https://gamedev-cheatsheet.com/concepts/camera-deadzone/",
+        "local":  "references/camera-deadzone.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "07F058414EEF8BD82348B951C2AE2F290ADA85D804EA34180ADE8C5BC9E0A557"
+    },
+    {
+        "id":  "input-buffering",
+        "url":  "https://gamedev-cheatsheet.com/concepts/input-buffering/",
+        "local":  "references/input-buffering.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "6B3E87C40CB42F57E55BE0268243C85EA659225AB1CB9ACE02BAB60EFAFBA3CE"
+    },
+    {
+        "id":  "acceleration-and-friction",
+        "url":  "https://gamedev-cheatsheet.com/concepts/acceleration-and-friction/",
+        "local":  "references/acceleration-and-friction.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "26862C0D1825796F8894647DB7399E49445DF58AE6EC8F9D5B927F27B5B53520"
+    },
+    {
+        "id":  "hit-stop",
+        "url":  "https://gamedev-cheatsheet.com/concepts/hit-stop/",
+        "local":  "references/hit-stop.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "3630A30D877AC3FDB9C14E889753DDE517F40BE4EEC5EE32703346EAB70CD099"
+    },
+    {
+        "id":  "invincibility-frames",
+        "url":  "https://gamedev-cheatsheet.com/concepts/invincibility-frames/",
+        "local":  "references/invincibility-frames.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "AD9E1D1388C8F0D7760E19C1AE577EC285A6B9A0048992366A7A710DD37F8C81"
+    },
+    {
+        "id":  "object-pooling",
+        "url":  "https://gamedev-cheatsheet.com/concepts/object-pooling/",
+        "local":  "references/object-pooling.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "B4D6AB4C0D9A4029072AFA3EC981B5B10EC64F1604B200E18F6ACE97135CB01A"
+    },
+    {
+        "id":  "state-machine",
+        "url":  "https://gamedev-cheatsheet.com/concepts/state-machine/",
+        "local":  "references/state-machine.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "6586F74D4F56A79931DF79DFCED5CBA7419000AFB743B3F481F3C85235C95DA0"
+    },
+    {
+        "id":  "hitbox-hurtbox",
+        "url":  "https://gamedev-cheatsheet.com/concepts/hitbox-hurtbox/",
+        "local":  "references/hitbox-hurtbox.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "5234FCA60B8EC8291AA4B77909F054474DF030DC0EC9B0F48A24FE3915DA798F"
+    },
+    {
+        "id":  "pathfinding",
+        "url":  "https://gamedev-cheatsheet.com/concepts/pathfinding/",
+        "local":  "references/pathfinding.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "2ED3F0B180A8ED445FAA42112A80BFB69BE0527A7EE1D40A44B5E838807F8D63"
+    },
+    {
+        "id":  "particle-system",
+        "url":  "https://gamedev-cheatsheet.com/concepts/particle-system/",
+        "local":  "references/particle-system.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "D5B4EBF31AEA1F26D8216232E832F34B70468F45B83D2DD9BABE5141347FC26D"
+    },
+    {
+        "id":  "fixed-timestep",
+        "url":  "https://gamedev-cheatsheet.com/concepts/fixed-timestep/",
+        "local":  "references/fixed-timestep.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "BF91C4CD615C50B4A53B8FCEF727BC9C7547E8A928CB9E82D841812EBE7A9674"
+    },
+    {
+        "id":  "steering-behaviors",
+        "url":  "https://gamedev-cheatsheet.com/concepts/steering-behaviors/",
+        "local":  "references/steering-behaviors.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "958414352D8769512DD20A29D55627FE812F02FDBB32250ECF3073B3A795F302"
+    },
+    {
+        "id":  "tunneling",
+        "url":  "https://gamedev-cheatsheet.com/concepts/tunneling/",
+        "local":  "references/tunneling.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "3B24615D5C27FFABA46EA55201EA948505D7C22BE60F2C51DC8AA46F174E86BD"
+    },
+    {
+        "id":  "seeded-noise",
+        "url":  "https://gamedev-cheatsheet.com/concepts/seeded-noise/",
+        "local":  "references/seeded-noise.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "B96B26F10D77E158F38DBC47063B8154D6AF586D4C8DC080FD383D2EFCD7FDE7"
+    },
+    {
+        "id":  "frame-budget",
+        "url":  "https://gamedev-cheatsheet.com/concepts/frame-budget/",
+        "local":  "references/frame-budget.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "804DADE4EEF19598AF2B3C8E26FA53E55F6EDC3933DD1C2CFDEB86A5D16DEDBC"
+    },
+    {
+        "id":  "draw-calls",
+        "url":  "https://gamedev-cheatsheet.com/concepts/draw-calls/",
+        "local":  "references/draw-calls.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "7D2197D8107820B1330AA0EE054723FB555EF3C32DF583B3C4468C5C3C72AA84"
+    },
+    {
+        "id":  "spatial-partitioning",
+        "url":  "https://gamedev-cheatsheet.com/concepts/spatial-partitioning/",
+        "local":  "references/spatial-partitioning.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "5A4BA45C4218D0AE269AE3AD8A1E89204ED5B0023A34E94BF6D1EDAC612EF4C1"
+    },
+    {
+        "id":  "overdraw",
+        "url":  "https://gamedev-cheatsheet.com/concepts/overdraw/",
+        "local":  "references/overdraw.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "9AA4170F5F73353343EC3BBDF3ED050647D2B0C85C0EAD0EB61C2A401029F26F"
+    },
+    {
+        "id":  "time-slicing",
+        "url":  "https://gamedev-cheatsheet.com/concepts/time-slicing/",
+        "local":  "references/time-slicing.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "7B63F3BF7DD0BAFE53CE6B9E7361E4B09D7B67F6D90CD50B41008B7F3A8BA939"
+    },
+    {
+        "id":  "texture-atlas",
+        "url":  "https://gamedev-cheatsheet.com/concepts/texture-atlas/",
+        "local":  "references/texture-atlas.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "9E0F112D8F9094C70D0F38EC4DA4BE980219FB511508FA634ABF81D2826FA907"
+    },
+    {
+        "id":  "chunk-streaming",
+        "url":  "https://gamedev-cheatsheet.com/concepts/chunk-streaming/",
+        "local":  "references/chunk-streaming.md",
+        "status":  200,
+        "kind":  "concept-text-and-pseudocode",
+        "sha256":  "B5257D3BD33C961398FAB8CE6903C4E25038C2AD83CC80A621926499D8AFC6C4"
+    },
+    {
+        "id":  "godot-time-domains",
+        "url":  "https://docs.godotengine.org/en/stable/tutorials/scripting/idle_and_physics_processing.html",
+        "local":  "references/godot-time-domains.md",
+        "kind":  "official-text-snapshot",
+        "sha256":  "86827C8DB6152219555A6589EB3A927A0BA7308B13F563B7C8563A7BA1744940"
+    },
+    {
+        "id":  "unreal-visibility",
+        "url":  "https://dev.epicgames.com/documentation/unreal-engine/visibility-and-occlusion-culling-in-unreal-engine",
+        "local":  "references/unreal-visibility.md",
+        "kind":  "official-text-snapshot",
+        "sha256":  "186E021A7A78B4D070A425113BA77C70DD93F98123DC19F63DC6F1E993E1387E"
+    },
+    {
+        "id":  "unity-random-state",
+        "url":  "https://docs.unity.com/en-us/engine/7000.0/script-reference/unityengine/random/initstate",
+        "local":  "references/unity-random-state.md",
+        "kind":  "official-text-snapshot",
+        "sha256":  "6B4186E40ED112F73933603C8CA8A2C2ED03ADE86546BEC155EAF422F9202982"
+    }
+]

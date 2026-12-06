@@ -1,0 +1,35 @@
+PASS 中文 App 名与合法包名、空目录通过校验
+PASS 拒绝非法包名 game
+PASS 拒绝非法包名 com..game
+PASS 拒绝非法包名 com.123game
+PASS 拒绝非法包名 com.game-name
+PASS 拒绝非法包名 com.class.game
+PASS 拒绝非法包名 com.测试
+PASS 拒绝空 App 名
+PASS 拒绝换行 App 名
+PASS Icon 留空通过校验，使用 Unity 默认图标
+PASS 拒绝非正方形 Icon
+PASS 拒绝危险或无效导出目录 G:\UnityProject\gameDemo\gameDemo
+PASS 拒绝危险或无效导出目录 G:\UnityProject\gameDemo
+PASS 拒绝危险或无效导出目录 G:/UnityProject/gameDemo/gameDemo/Assets
+PASS 拒绝危险或无效导出目录 G:\UnityProject\gameDemo\gameDemo\Library/Android
+PASS 拒绝危险或无效导出目录 G:\UnityProject\gameDemo\gameDemo\Packages/Android
+PASS 拒绝危险或无效导出目录 G:\UnityProject\gameDemo\gameDemo\Builds/YooAsset/Game
+PASS 拒绝危险或无效导出目录 G:\UnityProject\gameDemo\gameDemo\Builds/AndroidCheck_fb4eba9da3404fba98f03ce0c86ab2d5?bad
+PASS 拒绝覆盖非空目录
+PASS 安卓构建只包含 Main 场景
+PASS 构建参数设置为导出工程
+PASS 构建 Android DefaultPackage 离线资源
+PASS 资源加密与运行时 AES 解密一致，内置全部资源
+PASS 内置资源目录使用 YooAsset 配置
+PASS 未构建 YooAsset 时检查不通过
+PASS 已构建但未内置资源时检查不通过
+PASS 模拟完整的 Android 内置文件集通过存在及大小检查
+PASS 缺失内置资源文件时检查不通过
+PASS 内置资源大小不匹配时检查不通过
+PASS 其他平台产物不能冒充 Android 资源
+PASS 加密方式与运行时不符时检查不通过
+PASS 内置版本与构建产物不一致时检查不通过
+PASS 缺少内置 Catalog 时检查不通过
+ENVIRONMENT Android SDK 路径未配置或不存在。请在 Unity Preferences > External Tools 中配置。
+未执行实际工程导出；不会修改包名、App 名、Icon 或切换构建平台。

@@ -1,0 +1,1096 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4602926080907273803
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4602926080907273807}
+  - component: {fileID: 4602926080907273806}
+  - component: {fileID: 4602926080907273801}
+  m_Layer: 5
+  m_Name: Canvas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &4602926080907273807
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926080907273803}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_Children:
+  - {fileID: 4602926082455882816}
+  m_Father: {fileID: 4602926082262880951}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 0}
+--- !u!223 &4602926080907273806
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926080907273803}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 1
+  m_Camera: {fileID: 4602926082177799166}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_AdditionalShaderChannelsFlag: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_TargetDisplay: 0
+--- !u!114 &4602926080907273801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926080907273803}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_UiScaleMode: 1
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 1920, y: 1080}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+--- !u!1 &4602926081526826323
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4602926081526826327}
+  - component: {fileID: 4602926081526826326}
+  - component: {fileID: 4602926081526826320}
+  - component: {fileID: 4602926081526826321}
+  m_Layer: 5
+  m_Name: Image
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &4602926081526826327
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926081526826323}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 4602926082455882816}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -228.97, y: 311.84}
+  m_SizeDelta: {x: 363, y: 400}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &4602926081526826326
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926081526826323}
+  m_CullTransparentMesh: 0
+--- !u!114 &4602926081526826320
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926081526826323}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: ec9fb294ac3aedb4ab6c2718d9b763b3, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!114 &4602926081526826321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926081526826323}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e394ceffc5227134289a0f26c79d90b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _compositeParentGo: {fileID: 4602926082455882832}
+--- !u!1 &4602926081578975921
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4602926081578975926}
+  - component: {fileID: 4602926081578975925}
+  - component: {fileID: 4602926081578975924}
+  - component: {fileID: 4602926081578975914}
+  - component: {fileID: 4602926081578975927}
+  m_Layer: 5
+  m_Name: Text
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &4602926081578975926
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926081578975921}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 4602926082455882816}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 57.39}
+  m_SizeDelta: {x: 160, y: 30}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &4602926081578975925
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926081578975921}
+  m_CullTransparentMesh: 0
+--- !u!114 &4602926081578975924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926081578975921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: 09bd0d5b2834dd645a076d9c05d159b4, type: 3}
+    m_FontSize: 246
+    m_FontStyle: 0
+    m_BestFit: 0
+    m_MinSize: 10
+    m_MaxSize: 300
+    m_Alignment: 4
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 1
+    m_VerticalOverflow: 1
+    m_LineSpacing: 0.64
+  m_Text: <i><b>WIPE</b></i> FILTER
+--- !u!114 &4602926081578975914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926081578975921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6587057d2844d3d4f8081d90f97e533b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 1
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _gradientShape: 2
+  _diagonalFlip: 0
+  _gradientLinearAngle: 0
+  _gradientCenterX: 0
+  _gradientCenterY: 0
+  _gradientRadius: 1
+  _useSquareAspectRatio: 0
+  _gradient:
+    serializedVersion: 2
+    key0: {r: 0.21226418, g: 0.30390668, b: 1, a: 1}
+    key1: {r: 1, g: 0, b: 0.365098, a: 1}
+    key2: {r: 1, g: 0, b: 0.365098, a: 1}
+    key3: {r: 0.8490566, g: 0.18743323, b: 0.5700046, a: 0}
+    key4: {r: 0.8207547, g: 0.7230087, b: 0.19667137, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 65535
+    ctime2: 65535
+    ctime3: 48573
+    ctime4: 65535
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 65535
+    atime2: 65535
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_NumColorKeys: 2
+    m_NumAlphaKeys: 2
+  _gradientLerp: 1
+  _gradientColorSpace: 0
+  _gradientWrap: 0
+  _gradientDither: 0
+  _fillSpace: 0
+  _gradientScale: 1
+  _gradientScaleCenter: 0.5
+  _gradientOffset: 0
+  _scrollDeltaTime: 0
+  _scrollSpeed: 0
+  _blendMode: 1
+  _blendModeForceGammaSpace: 0
+--- !u!114 &4602926081578975927
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926081578975921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e394ceffc5227134289a0f26c79d90b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _compositeParentGo: {fileID: 4602926082455882832}
+--- !u!1 &4602926082177799161
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4602926082177799164}
+  - component: {fileID: 4602926082177799166}
+  m_Layer: 0
+  m_Name: Camera
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4602926082177799164
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082177799161}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 4602926082262880951}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!20 &4602926082177799166
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082177799161}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.20754719, g: 0.20754719, b: 0.20754719, a: 0}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_FocalLength: 50
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 200
+  field of view: 60
+  orthographic: 1
+  orthographic size: 5
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 0
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!1 &4602926082262880944
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4602926082262880951}
+  - component: {fileID: 4602926082262880950}
+  - component: {fileID: 4602926082262880945}
+  m_Layer: 0
+  m_Name: Demo-WipeFilter
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4602926082262880951
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082262880944}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 4602926082177799164}
+  - {fileID: 4602926080907273807}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4602926082262880950
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082262880944}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0acce8afce22c14bbd1872099ce177d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  title: UIFX Wipe Filter
+  slug: wipe-filter
+  bundle: 3
+  exactBundle: 0
+--- !u!114 &4602926082262880945
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082262880944}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20b1c0ce1994e964ca5f2e87e0134c2a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _examplesParent: {fileID: 4602926082455882832}
+  _wipe: {fileID: 4602926082455882833}
+  _duration: 1.33
+  _loop: 1
+  _shuffle: 1
+--- !u!1 &4602926082455882832
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4602926082455882816}
+  - component: {fileID: 4602926082455882819}
+  - component: {fileID: 4602926082455882818}
+  - component: {fileID: 4602926082455882833}
+  - component: {fileID: 4602926082455882829}
+  - component: {fileID: 4602926082455882828}
+  - component: {fileID: 4602926082455882831}
+  - component: {fileID: 4746941325784894799}
+  - component: {fileID: 1568842656230292640}
+  - component: {fileID: 1781795612548102379}
+  - component: {fileID: 7821214854269193077}
+  - component: {fileID: 7342877456804124755}
+  - component: {fileID: 3670716424683591403}
+  - component: {fileID: 607931273795274011}
+  - component: {fileID: 8982989024458665948}
+  - component: {fileID: 8537844667748779124}
+  - component: {fileID: 6583377620833805864}
+  - component: {fileID: 8233434682346254752}
+  - component: {fileID: 3393740217544781842}
+  - component: {fileID: 6077172519505326894}
+  - component: {fileID: 2843041754671321525}
+  m_Layer: 5
+  m_Name: Composite
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &4602926082455882816
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 4602926081578975926}
+  - {fileID: 4602926081526826327}
+  m_Father: {fileID: 4602926080907273807}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -116.6}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &4602926082455882819
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_CullTransparentMesh: 0
+--- !u!114 &4602926082455882818
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8926b6895c80c3b42989342cd6ccd96b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  _overrideRoot: {fileID: 0}
+  _childGraphics:
+  - {fileID: 4602926081578975924}
+  - {fileID: 4602926081526826320}
+--- !u!114 &4602926082455882833
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 20
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeDirection, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 029b67933e3717e4088bf3dfdaf52e71, type: 3}
+        _shape: 0
+        _softness: 0
+--- !u!114 &4602926082455882829
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ed911e8922bb7b408a8465e024d4eb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 1
+  _renderSpace: 0
+  _expand: 1
+  _sourceArea: 0
+  _downSample: 0
+  _blur: 28
+  _sourceAlpha: 1
+  _angle: 180
+  _distance: 25
+  _spread: -3
+  _hardness: 1
+  _color: {r: 0.2264151, g: 0.2264151, b: 0.2264151, a: 1}
+  _mode: 2
+--- !u!114 &4602926082455882828
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeDirection, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 029b67933e3717e4088bf3dfdaf52e71, type: 3}
+        _shape: 0
+        _softness: 144.01
+--- !u!114 &4602926082455882831
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeDirection, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 029b67933e3717e4088bf3dfdaf52e71, type: 3}
+        _shape: 1
+        _softness: 32.68
+--- !u!114 &4746941325784894799
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeDirection, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 029b67933e3717e4088bf3dfdaf52e71, type: 3}
+        _shape: 3
+        _softness: 0
+--- !u!114 &1568842656230292640
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeIris, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 76559104ad27ca3418bf788caebb8f6c, type: 3}
+        _shape: 0
+        _softness: 86.9
+--- !u!114 &1781795612548102379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeIris, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 76559104ad27ca3418bf788caebb8f6c, type: 3}
+        _shape: 4
+        _softness: 14.12
+--- !u!114 &7821214854269193077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeIris, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 76559104ad27ca3418bf788caebb8f6c, type: 3}
+        _shape: 8
+        _softness: 86.9
+--- !u!114 &7342877456804124755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeRadial, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 7fa0b8a6e8532cc468ee60ef3c5a1940, type: 3}
+        _shape: 1
+        _spokes: 10
+        _softness: 1.5
+--- !u!114 &3670716424683591403
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 1
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeSlide, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 429a6af50a1788241819d01142e7cefe, type: 3}
+        _direction: 0
+        _padding: 0
+        _softness: 432.37
+--- !u!114 &607931273795274011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 1
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeSlide, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 429a6af50a1788241819d01142e7cefe, type: 3}
+        _direction: 1
+        _padding: 0
+        _softness: 249.5
+--- !u!114 &8982989024458665948
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeNoise, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 51171b8005bd1904091401707920eac4, type: 3}
+        _shape: 0
+        _size: 8
+        _spread: 256
+        _softness: 0
+--- !u!114 &8537844667748779124
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeNoise, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 51171b8005bd1904091401707920eac4, type: 3}
+        _shape: 3
+        _size: 6.28
+        _spread: 686
+        _softness: 319.1
+--- !u!114 &6583377620833805864
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeNoise, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 51171b8005bd1904091401707920eac4, type: 3}
+        _shape: 2
+        _size: 8
+        _spread: 256
+        _softness: 0
+--- !u!114 &8233434682346254752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeBlinds, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 12a5e193fe9d7734ebbaaa29d3fd73a6, type: 3}
+        _shape: 0
+        _edge: 1
+        _size: 98.13
+        _cascade: 0
+        _softness: 32.3
+--- !u!114 &3393740217544781842
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeBlinds, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 12a5e193fe9d7734ebbaaa29d3fd73a6, type: 3}
+        _shape: 1
+        _edge: 2
+        _size: 88.6
+        _cascade: 0
+        _softness: 1
+--- !u!114 &6077172519505326894
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeBlinds, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 12a5e193fe9d7734ebbaaa29d3fd73a6, type: 3}
+        _shape: 1
+        _edge: 0
+        _size: 25
+        _cascade: 53.35
+        _softness: 4.6
+--- !u!114 &2843041754671321525
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4602926082455882832}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66a3bba39a5a6ff46952d8330b7c1674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _strength: 0
+  _renderSpace: 0
+  _expand: 0
+  _sourceArea: 0
+  _invertDirection: 0
+  _wipeInstance:
+    id: 0
+  _easing:
+    _preset: 1
+  references:
+    version: 1
+    00000000:
+      type: {class: WipeBlinds, ns: ChocDino.UIFX, asm: ChocDino.UIFX}
+      data:
+        _shader: {fileID: 4800000, guid: 12a5e193fe9d7734ebbaaa29d3fd73a6, type: 3}
+        _shape: 2
+        _edge: 0
+        _size: 15.29
+        _cascade: 62.7
+        _softness: 1

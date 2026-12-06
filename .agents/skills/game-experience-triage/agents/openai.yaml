@@ -1,0 +1,5 @@
+interface:
+  display_name: "游戏体验白话诊断"
+  short_description: "把游戏白话问题转为原因排查、最小改进方案、代价和可观察验收"
+policy:
+  allow_implicit_invocation: true

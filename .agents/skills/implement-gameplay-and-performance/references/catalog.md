@@ -1,0 +1,46 @@
+# 本地游戏开发参考目录
+
+[返回 Skill](../SKILL.md)
+
+34 项中文用途、实现边界、验收和原站正文／伪代码均保存在本目录，无需联网阅读。原站交互动画未包含。原始地址仅作为来源记录保存在 sources.json，不是 Skill 的运行依赖。
+
+- [01 射线检测 · Raycasting](raycasting.md)
+- [02 表面法线 · Normals](normals.md)
+- [03 细节层级 LOD · Level of detail](level-of-detail.md)
+- [04 视锥剔除 · Frustum culling](frustum-culling.md)
+- [05 片元着色器 · Fragment shader](fragment-shader.md)
+- [06 公告板朝向 · Billboarding](billboarding.md)
+- [07 四元数旋转 · Quaternions](quaternions.md)
+- [08 深度冲突 · Z-fighting](z-fighting.md)
+- [09 时间步长 dt · Delta time](delta-time.md)
+- [10 土狼时间／离地宽限 · Coyote time](coyote-time.md)
+- [11 缓动 · Easing](easing.md)
+- [12 镜头震动 · Screen shake](screen-shake.md)
+- [13 挤压与拉伸 · Squash and stretch](squash-and-stretch.md)
+- [14 镜头死区 · Camera deadzone](camera-deadzone.md)
+- [15 输入缓冲 · Input buffering](input-buffering.md)
+- [16 加速与减速 · Acceleration and friction](acceleration-and-friction.md)
+- [17 打击停顿／顿帧 · Hit stop](hit-stop.md)
+- [18 无敌时间 i-frames · Invincibility frames](invincibility-frames.md)
+- [19 对象池 · Object pooling](object-pooling.md)
+- [20 有限状态机 FSM · Finite state machine](state-machine.md)
+- [21 攻击判定框与受击框 · Hitbox and hurtbox](hitbox-hurtbox.md)
+- [22 A* 寻路 · A* pathfinding](pathfinding.md)
+- [23 粒子系统 · Particle system](particle-system.md)
+- [24 固定时间步 · Fixed timestep](fixed-timestep.md)
+- [25 转向行为 · Steering behaviors](steering-behaviors.md)
+- [26 高速穿透 · Tunneling](tunneling.md)
+- [27 带种子噪声／程序化生成 · Seeded noise](seeded-noise.md)
+- [28 帧时间预算 · Frame budget](frame-budget.md)
+- [29 绘制调用与实例化 · Draw calls](draw-calls.md)
+- [30 空间划分 · Spatial partitioning](spatial-partitioning.md)
+- [31 重复绘制／像素覆盖成本 · Overdraw](overdraw.md)
+- [32 跨帧分摊 · Time slicing](time-slicing.md)
+- [33 纹理图集 · Texture atlas](texture-atlas.md)
+- [34 分块流式加载 · Chunk streaming](chunk-streaming.md)
+
+## 技术参考
+
+- [Godot 每帧处理与物理处理](godot-time-domains.md)
+- [Unreal 可见性与遮挡剔除](unreal-visibility.md)
+- [Unity 随机种子与状态](unity-random-state.md)

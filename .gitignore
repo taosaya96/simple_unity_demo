@@ -1,0 +1,60 @@
+# Unity 工程位于本目录下的 gameDemo/。
+# Unity 缓存与本机状态
+/gameDemo/[Ll]ibrary/
+/gameDemo/[Tt]emp/
+/gameDemo/[Oo]bj/
+/gameDemo/[Ll]ogs/
+/gameDemo/[Uu]ser[Ss]ettings/
+/gameDemo/[Ee]xported[Oo]bj/
+/gameDemo/[Mm]emory[Cc]aptures/
+/gameDemo/[Rr]ecordings/
+/gameDemo/[Cc]rash[Rr]eports/
+
+# 构建与导出产物
+/gameDemo/[Bb]uild/
+/gameDemo/[Bb]uilds/
+/gameDemo/[Bb]undles/
+*.apk
+*.aab
+*.unitypackage
+
+# YooAsset 生成包与运行缓存，源资源 Assets/Game/Res 不忽略。
+/gameDemo/yoo/
+/gameDemo/Assets/StreamingAssets/yoo/
+/gameDemo/Assets/StreamingAssets/yoo.meta
+
+# IDE 自动生成文件与个人配置
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.opendb
+*.VC.db
+*.csproj.DotSettings
+*.DotSettings.user
+*.pidb.meta
+
+# 本地 Android 构建缓存与签名文件
+.gradle/
+*.keystore
+*.jks
+
+# 系统临时文件
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+~$*
+
+# 保留源文件、源资源及其 .meta、Packages、ProjectSettings、
+# AGENTS.md、.cursor/rules、.agents/skills 和 Docs。

@@ -1,0 +1,9 @@
+<linker>
+  <!-- Updated by the Tools JSON model check and before builds. -->
+  <assembly fullname="Assembly-CSharp">
+    <type fullname="GameDemo.JsonCore" preserve="all" />
+    <type fullname="GameDemo.JsonDataModel" preserve="all" />
+    <type fullname="GameDemo.VectorConverter" preserve="all" />
+  </assembly>
+</linker>
+
